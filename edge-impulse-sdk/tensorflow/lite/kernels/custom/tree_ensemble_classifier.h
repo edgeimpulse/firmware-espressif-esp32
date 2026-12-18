@@ -35,7 +35,11 @@
 #ifndef TENSORFLOW_LITE_MICRO_KERNELS_TREE_ENSEMBLE_CLASSIFIER_H_
 #define TENSORFLOW_LITE_MICRO_KERNELS_TREE_ENSEMBLE_CLASSIFIER_H_
 
+#if EI_CLASSIFIER_USE_FULL_TFLITE
+#include "tensorflow-lite/tensorflow/lite/c/common.h"
+#else
 #include "edge-impulse-sdk/tensorflow/lite/c/common.h"
+#endif // EI_CLASSIFIER_USE_FULL_TFLITE
 
 namespace tflite {
 namespace ops {
